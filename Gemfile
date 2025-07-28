@@ -5,7 +5,7 @@ source 'https://rubygems.org'
 gem 'alba'
 gem 'bootsnap', require: false
 gem 'dry-validation'
-gem 'pg', '~> 1.1'
+gem 'pg', '~> 1.6'
 gem 'puma', '>= 5.0'
 gem 'rails', '~> 8.0.1'
 gem 'rswag'
